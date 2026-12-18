@@ -429,10 +429,10 @@
 
         lower_layer {
             bindings = <
-&kp TILDE  &trans  &trans      &trans              &trans        &trans           &trans  &trans  &trans  &trans  &trans  &none
-&kp GRAVE  &trans  &trans      &trans              &trans        &trans           &kp H   &kp J   &kp K   &kp L   &trans  &none
-&kp LSHFT  &kp F1  &kp LA(F1)  &kp LC(LEFT_SHIFT)  &kp LEFT_ALT  &kp LA(LCTRL)    &trans  &trans  &trans  &trans  &trans  &none
-                               &trans              &trans        &kp LGUI         &trans  &trans  &trans
+&kp TILDE  &trans  &trans      &trans              &trans        &trans           &trans          &trans          &trans        &trans           &trans  &none
+&kp GRAVE  &trans  &trans      &trans              &trans        &trans           &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &trans  &none
+&kp LSHFT  &kp F1  &kp LA(F1)  &kp LC(LEFT_SHIFT)  &kp LEFT_ALT  &kp LA(LCTRL)    &trans          &trans          &trans        &trans           &trans  &none
+                               &trans              &trans        &kp LGUI         &trans          &trans          &trans
             >;
         };
 
