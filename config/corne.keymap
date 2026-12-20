@@ -290,6 +290,11 @@
             bindings = <&kp LG(LC(LEFT_ALT))>;
             key-positions = <35 34 33>;
         };
+
+        question {
+            bindings = <&kp QUESTION>;
+            key-positions = <33 34>;
+        };
     };
 };
 
